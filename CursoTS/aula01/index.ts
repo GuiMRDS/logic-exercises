@@ -1,3 +1,1 @@
-const nome = "Guilherme";
-
-export default nome;
+console.log("OLá");
