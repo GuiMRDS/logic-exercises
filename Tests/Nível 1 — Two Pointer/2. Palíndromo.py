@@ -4,13 +4,12 @@
 # Entrada: "hello"
 # Saída: false
 
-
-def TwoPointer(pal):
+def Palindromo(string):
     left = 0
-    right = len(pal) - 1
+    right = len(string) - 1
 
     while left < right:
-        if pal[left] == pal[right]:
+        if string[left] == string[right]:
             return True
 
         left += 1
@@ -19,5 +18,5 @@ def TwoPointer(pal):
     return False
 
 
-print(TwoPointer('racecar'))
-print(TwoPointer('hello'))
+print(Palindromo("racecar"))
+print(Palindromo("hello"))
