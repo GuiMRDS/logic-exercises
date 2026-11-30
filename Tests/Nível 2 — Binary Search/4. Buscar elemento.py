@@ -4,8 +4,7 @@ target = 7
 # Saída:
 # 3
 
-
-def binary_search(array, target):
+def binart_search(array, target):
     low = 0
     high = len(array) - 1
 
@@ -21,7 +20,8 @@ def binary_search(array, target):
         else:
             low = mid + 1
 
+
     return -1
 
 
-print(binary_search(array, target))
+print(binart_search(array, target))
