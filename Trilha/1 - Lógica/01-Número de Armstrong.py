@@ -13,7 +13,27 @@
 
 
 def eh_armstrong(n):
-    pass
+    # Descobre a quantidade de dígitos
+    quantidade = 0
+    temp = n
+
+    if temp == 0:
+        quantidade = 1
+    else:
+        while temp > 0:
+            temp //= 10
+            quantidade += 1
+
+    # Calcula a soma dos dígitos elevados à potência
+    soma = 0
+    temp = n
+
+    while temp > 0:
+        digito = temp % 10
+        soma += digito ** quantidade
+        temp //= 10
+
+    return soma == n
 
 
 # ---------------- Testes (não altere) ----------------
@@ -24,4 +44,4 @@ if __name__ == "__main__":
     assert eh_armstrong(370) == True
     assert eh_armstrong(0) == True
     assert eh_armstrong(10) == False
-    print("✅ Todos os testes passaram!")
+    print("Todos os testes passaram!")
