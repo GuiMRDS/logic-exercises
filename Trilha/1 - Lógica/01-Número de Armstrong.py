@@ -15,6 +15,7 @@
 def eh_armstrong(n):
     pass
 
+
 # ---------------- Testes (não altere) ----------------
 if __name__ == "__main__":
     assert eh_armstrong(153) == True
