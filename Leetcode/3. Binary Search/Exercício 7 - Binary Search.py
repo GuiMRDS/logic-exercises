@@ -4,25 +4,23 @@ target = 7
 # Resposta:
 # 3
 
-
 def BinarySearch(nums, target):
     left = 0
-    right = len(nums)-1
+    right = len(nums) - 1
 
-    while(left < right):
+    while left < right:
         mid = (left + right) // 2
 
         if mid == target:
             return mid
 
-        elif mid < target:
-            mid = mid - 1
-
+        elif mid > target:
+            left+=1
         else:
-            mid = mid + 1
+            right-=1
+
 
     return False
-
 
 
 print(BinarySearch(nums, target))
