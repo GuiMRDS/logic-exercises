@@ -8,7 +8,10 @@ function isValidPalidrome(s) {
   let right = s.length - 1;
 
   while (left < right) {
-    if (s[left] == s[right]) return true;
+    if (s[left] == s[right]) {
+      return true;
+    }
+
     left++;
     right--;
   }
