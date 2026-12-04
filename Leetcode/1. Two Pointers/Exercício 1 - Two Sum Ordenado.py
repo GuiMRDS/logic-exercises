@@ -13,23 +13,7 @@ def TwoPointerBruteForce(nums, target):
     return False
 
 
-def TwoPointer(nums, target):
-    left = 0
-    right = len(nums) - 1
 
-    while left < right:
-        sum = nums[left] + nums[right]
-
-        if sum == target:
-            return left, right
-
-        elif sum < target:
-            left=left+1
-
-        else:
-            right=right-1
-
-    return False
 
 
 
