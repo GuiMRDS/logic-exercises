@@ -1,1 +1,1 @@
-console.log("OLá");
+const nome = "guilherme";
